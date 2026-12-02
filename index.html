@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+
+    <!-- Conectar CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Conectar JavaScript
+    defer: faz o navegador esperar o HTML ser interpretado antes de executar o JS -->
+    <script src="script.js" defer></script>
+
+</head>
+<body>
+
+    <!-- main: representa o conteúdo principal da página 
+    class: identifica para personalizá-lo no CSS -->
+    <main class="calculadora">
+    
+    <!-- id: identifica esse elemento no JS
+    0: é o conteúdo inicial do visor -->
+    <div class="visor" id="visor">0</div>
+    
+    <!-- div: agrupa elementos do HTML -->
+    <div class="botoes">
+            
+            <!-- button: cria um botão clicável 
+            data-*: atributos personalizados que o JS pode identificar 
+            data-valor: números e vírgula
+            data-acao: limpar, inverter, porcentagem e igual
+            data-operacao: somar, subtrair, multiplicar e dividir -->
+            <button data-acao="limpar">C</button>
+            <button data-acao="inverter">±</button>
+            <button data-acao="porcentagem">%</button>
+            <button data-operacao="dividir">÷</button>
+
+            <button data-valor="7">7</button>
+            <button data-valor="8">8</button>
+            <button data-valor="9">9</button>
+            <button data-operacao="multiplicar">×</button>
+
+            <button data-valor="4">4</button>
+            <button data-valor="5">5</button>
+            <button data-valor="6">6</button>
+            <button data-operacao="subtrair">-</button>
+
+            <button data-valor="1">1</button>
+            <button data-valor="2">2</button>
+            <button data-valor="3">3</button>
+            <button data-operacao="somar">+</button>
+
+            <button data-valor="0">0</button>
+            <button data-valor=",">,</button>
+            <button data-acao="igual">=</button>
+
+    </div>
+
+</main>
+</body>
+</html>

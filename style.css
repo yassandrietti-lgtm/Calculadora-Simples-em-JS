@@ -1,0 +1,141 @@
+/* Remove as configurações padrões do navegador */
+* {
+
+    /* Remove margens externas */
+    margin: 0;
+
+    /* Remove espaçamentos internos */
+    padding: 0;
+
+    /* Facilita controlar as dimensões */
+    box-sizing: border-box;
+}
+
+/* Personaliza o corpo da página */
+body {
+
+    /* Define a cor de fundo e a fonte */
+    background-color: #fce0e0;
+    font-family: Arial, sans-serif;
+
+    /* Ativa o flexbox */
+    display: flex;
+
+    /* Centraliza o conteúdo horizontal e verticalmente */
+    justify-content: center;
+    align-items: center;
+
+    /* Garante a altura da tela */
+    min-height: 100vh;
+}
+      
+    /* corpo da calculadora */
+    .calculadora {
+
+    /* cor de fundo */
+    background-color: #b9dced;
+
+    /* largura */
+    width: 320px;
+
+    /* espaço interno entre a borda e os elementos */
+    padding: 20px;
+
+    /* arredonda os cantos */
+    border-radius: 15px;
+}
+
+    /* Visor da calculadora */
+    .visor {
+    background-color: #eee;
+    color: #222;
+    font-size: 32px;
+    text-align: right;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+  
+    /* Área que agrupa os botões */
+    .botoes {
+    
+    /* transforma o elemento em uma grade */
+    display: grid;
+
+    /* Cria 4 colunas de tamanhos iguais 
+    repeat: repete uma informação
+    4: quantidade de colunas
+    1fr: uma fração do espaço disponivel*/
+    grid-template-columns: repeat(4, 1fr);
+
+    /* cria um espaço de 10px entre os botões */
+    gap: 10px;
+}
+
+    /* Aparência dos botões */
+    .botoes button {
+    background-color: #6ec0fe;
+    color: white;
+
+    /* remove a borda padrão */
+    border: none;
+    border-radius: 8px;
+    padding: 15px;
+    font-size: 20px;
+
+    /* mostra a mãozinha ao passar o mouse */
+    cursor: pointer;
+}
+
+    /* hover: aplica o estilo quando o mouse passa por cima do botão */
+    .botoes button:hover {
+    background-color: #00a6ff;
+}
+
+    /* button[data-operacao]: seleciona todos os botões que possuem o atributo data-operacao */
+    .botoes button[data-operacao] {
+    background-color: #d9a0f8;
+    color: white;
+}
+
+    /* efeito ao passar o mouse nos operadores */
+    .botoes button[data-operacao]:hover {
+    background-color: #d400ff;
+}
+
+    /* botão de igual */
+    .botoes button[data-acao="igual"] {
+    background-color: #ff86bd;
+    color: white;
+}
+
+    /* efeito ao passar o mouse no botão de igual */
+    .botoes button[data-acao="igual"]:hover {
+    background-color: #ff33b8;
+}
+
+    /* grid-column: controla o espaço ocupado pelo elemento nas colunas do css
+    span 2: botão zero ocupa duas colunas */
+    .botoes button[data-valor="0"] {
+    grid-column: span 2;
+}
+
+    /* Adaptação para telas pequenas 
+    media: regra aplica estilos dependendo das características da tela
+    essas alterações serão aplicadas quando a largura da tela for de até 400 pixels */
+    @media (max-width: 400px) {
+
+    .calculadora {
+        width: 90%;
+    }
+
+    .botoes {
+        gap: 8px;
+    }
+
+    .botoes button {
+        padding: 12px;
+        font-size: 18px;
+    }
+}
+
